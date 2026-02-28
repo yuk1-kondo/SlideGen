@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001 /* SlideGenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001 /* SlideGenApp.swift */; };
+		A10002 /* SlideModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002 /* SlideModels.swift */; };
+		A10003 /* LLMService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003 /* LLMService.swift */; };
+		A10004 /* PresentationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004 /* PresentationStore.swift */; };
+		A10005 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005 /* HomeView.swift */; };
+		A10006 /* NewPresentationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006 /* NewPresentationView.swift */; };
+		A10007 /* SlideEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007 /* SlideEditorView.swift */; };
+		A10008 /* SlidePreviewCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008 /* SlidePreviewCard.swift */; };
+		A10009 /* SlideEditSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009 /* SlideEditSheet.swift */; };
+		A10010 /* TemplateSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010 /* TemplateSelectorView.swift */; };
+		A10011 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011 /* ExportView.swift */; };
+		A10012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10012 /* Assets.xcassets */; };
+		A10013 /* PresentationModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013 /* PresentationModeView.swift */; };
+		A10014 /* AIEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014 /* AIEditView.swift */; };
+		A10015 /* ColorSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015 /* ColorSettingsView.swift */; };
+		A10016 /* SlidePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016 /* SlidePickerView.swift */; };
+		A10017 /* MarkdownParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017 /* MarkdownParser.swift */; };
+		A10018 /* MarkdownImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018 /* MarkdownImportView.swift */; };
+		A10019 /* DrawingOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10019 /* DrawingOverlayView.swift */; };
+		A10020 /* WatchConnectivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10020 /* WatchConnectivityService.swift */; };
+		A10021 /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10021 /* WatchConnectivity.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		A10022 /* SpeakerCoachService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10022 /* SpeakerCoachService.swift */; };
+		A10023 /* ThemeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10023 /* ThemeStore.swift */; };
+		A10024 /* CollaborationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10024 /* CollaborationService.swift */; };
+		A10025 /* ExternalDisplayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10025 /* ExternalDisplayManager.swift */; };
+		A10026 /* SpeakerCoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10026 /* SpeakerCoachView.swift */; };
+		A10027 /* ThemeBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10027 /* ThemeBuilderView.swift */; };
+		A10028 /* CollaborationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10028 /* CollaborationView.swift */; };
+		A10029 /* SlideDrawingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10029 /* SlideDrawingView.swift */; };
+		A10030 /* PresenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10030 /* PresenterView.swift */; };
+		A10031 /* VoiceInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10031 /* VoiceInputView.swift */; };
+		A10032 /* PencilKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10032 /* PencilKit.framework */; };
+		A10033 /* MultipeerConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10033 /* MultipeerConnectivity.framework */; };
+		A10040 /* iCloudSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10040 /* iCloudSyncService.swift */; };
+		A10041 /* WebImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10041 /* WebImportService.swift */; };
+		A10042 /* DesignScoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10042 /* DesignScoreService.swift */; };
+		A10043 /* RehearsalRecordingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10043 /* RehearsalRecordingService.swift */; };
+		A10044 /* LiveCaptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10044 /* LiveCaptionService.swift */; };
+		A10045 /* QRShareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10045 /* QRShareView.swift */; };
+		A10046 /* PPTXExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10046 /* PPTXExportView.swift */; };
+		A10047 /* CameraImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10047 /* CameraImportView.swift */; };
+		A10048 /* BuildAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10048 /* BuildAnimationView.swift */; };
+		A20001 /* SlideGenWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20001 /* SlideGenWatchApp.swift */; };
+		A20002 /* WatchRemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20002 /* WatchRemoteView.swift */; };
+		A20003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B20003 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10001 /* SlideGenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideGenApp.swift; sourceTree = "<group>"; };
+		B10002 /* SlideModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideModels.swift; sourceTree = "<group>"; };
+		B10003 /* LLMService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMService.swift; sourceTree = "<group>"; };
+		B10004 /* PresentationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresentationStore.swift; sourceTree = "<group>"; };
+		B10005 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B10006 /* NewPresentationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewPresentationView.swift; sourceTree = "<group>"; };
+		B10007 /* SlideEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideEditorView.swift; sourceTree = "<group>"; };
+		B10008 /* SlidePreviewCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlidePreviewCard.swift; sourceTree = "<group>"; };
+		B10009 /* SlideEditSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideEditSheet.swift; sourceTree = "<group>"; };
+		B10010 /* TemplateSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateSelectorView.swift; sourceTree = "<group>"; };
+		B10011 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		B10012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10013 /* PresentationModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresentationModeView.swift; sourceTree = "<group>"; };
+		B10014 /* AIEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIEditView.swift; sourceTree = "<group>"; };
+		B10015 /* ColorSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorSettingsView.swift; sourceTree = "<group>"; };
+		B10016 /* SlidePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlidePickerView.swift; sourceTree = "<group>"; };
+		B10017 /* MarkdownParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownParser.swift; sourceTree = "<group>"; };
+		B10018 /* MarkdownImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownImportView.swift; sourceTree = "<group>"; };
+		B10019 /* DrawingOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingOverlayView.swift; sourceTree = "<group>"; };
+		B10020 /* WatchConnectivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityService.swift; sourceTree = "<group>"; };
+		B10021 /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = System/Library/Frameworks/WatchConnectivity.framework; sourceTree = SDKROOT; };
+		B10022 /* SpeakerCoachService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakerCoachService.swift; sourceTree = "<group>"; };
+		B10023 /* ThemeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeStore.swift; sourceTree = "<group>"; };
+		B10024 /* CollaborationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollaborationService.swift; sourceTree = "<group>"; };
+		B10025 /* ExternalDisplayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalDisplayManager.swift; sourceTree = "<group>"; };
+		B10026 /* SpeakerCoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakerCoachView.swift; sourceTree = "<group>"; };
+		B10027 /* ThemeBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeBuilderView.swift; sourceTree = "<group>"; };
+		B10028 /* CollaborationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollaborationView.swift; sourceTree = "<group>"; };
+		B10029 /* SlideDrawingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideDrawingView.swift; sourceTree = "<group>"; };
+		B10030 /* PresenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresenterView.swift; sourceTree = "<group>"; };
+		B10031 /* VoiceInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceInputView.swift; sourceTree = "<group>"; };
+		B10032 /* PencilKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PencilKit.framework; path = System/Library/Frameworks/PencilKit.framework; sourceTree = SDKROOT; };
+		B10033 /* MultipeerConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MultipeerConnectivity.framework; path = System/Library/Frameworks/MultipeerConnectivity.framework; sourceTree = SDKROOT; };
+		B10040 /* iCloudSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iCloudSyncService.swift; sourceTree = "<group>"; };
+		B10041 /* WebImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebImportService.swift; sourceTree = "<group>"; };
+		B10042 /* DesignScoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignScoreService.swift; sourceTree = "<group>"; };
+		B10043 /* RehearsalRecordingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RehearsalRecordingService.swift; sourceTree = "<group>"; };
+		B10044 /* LiveCaptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveCaptionService.swift; sourceTree = "<group>"; };
+		B10045 /* QRShareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRShareView.swift; sourceTree = "<group>"; };
+		B10046 /* PPTXExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PPTXExportView.swift; sourceTree = "<group>"; };
+		B10047 /* CameraImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraImportView.swift; sourceTree = "<group>"; };
+		B10048 /* BuildAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildAnimationView.swift; sourceTree = "<group>"; };
+		B10049 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10050 /* SlideGen.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SlideGen.entitlements; sourceTree = "<group>"; };
+		B20001 /* SlideGenWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideGenWatchApp.swift; sourceTree = "<group>"; };
+		B20002 /* WatchRemoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRemoteView.swift; sourceTree = "<group>"; };
+		B20003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C10001 /* SlideGen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SlideGen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20001 /* SlideGenWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SlideGenWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10021 /* WatchConnectivity.framework in Frameworks */,
+				A10032 /* PencilKit.framework in Frameworks */,
+				A10033 /* MultipeerConnectivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D20001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E10001 = {
+			isa = PBXGroup;
+			children = (
+				E10002 /* SlideGen */,
+				E20001 /* SlideGenWatch */,
+				E10007 /* Frameworks */,
+				E10005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E10002 /* SlideGen */ = {
+			isa = PBXGroup;
+			children = (
+				B10001 /* SlideGenApp.swift */,
+				B10049 /* Info.plist */,
+				B10050 /* SlideGen.entitlements */,
+				E10003 /* Models */,
+				E10004 /* Services */,
+				E10006 /* Views */,
+				B10012 /* Assets.xcassets */,
+			);
+			path = SlideGen;
+			sourceTree = "<group>";
+		};
+		E10003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10002 /* SlideModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E10004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10003 /* LLMService.swift */,
+				B10004 /* PresentationStore.swift */,
+				B10017 /* MarkdownParser.swift */,
+				B10020 /* WatchConnectivityService.swift */,
+				B10022 /* SpeakerCoachService.swift */,
+				B10023 /* ThemeStore.swift */,
+				B10024 /* CollaborationService.swift */,
+				B10025 /* ExternalDisplayManager.swift */,
+				B10040 /* iCloudSyncService.swift */,
+				B10041 /* WebImportService.swift */,
+				B10042 /* DesignScoreService.swift */,
+				B10043 /* RehearsalRecordingService.swift */,
+				B10044 /* LiveCaptionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E10005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10001 /* SlideGen.app */,
+				C20001 /* SlideGenWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E10006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10005 /* HomeView.swift */,
+				B10006 /* NewPresentationView.swift */,
+				B10007 /* SlideEditorView.swift */,
+				B10008 /* SlidePreviewCard.swift */,
+				B10009 /* SlideEditSheet.swift */,
+				B10010 /* TemplateSelectorView.swift */,
+				B10011 /* ExportView.swift */,
+				B10013 /* PresentationModeView.swift */,
+				B10014 /* AIEditView.swift */,
+				B10015 /* ColorSettingsView.swift */,
+				B10016 /* SlidePickerView.swift */,
+				B10018 /* MarkdownImportView.swift */,
+				B10019 /* DrawingOverlayView.swift */,
+				B10026 /* SpeakerCoachView.swift */,
+				B10027 /* ThemeBuilderView.swift */,
+				B10028 /* CollaborationView.swift */,
+				B10029 /* SlideDrawingView.swift */,
+				B10030 /* PresenterView.swift */,
+				B10031 /* VoiceInputView.swift */,
+				B10045 /* QRShareView.swift */,
+				B10046 /* PPTXExportView.swift */,
+				B10047 /* CameraImportView.swift */,
+				B10048 /* BuildAnimationView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E10007 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B10021 /* WatchConnectivity.framework */,
+				B10032 /* PencilKit.framework */,
+				B10033 /* MultipeerConnectivity.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E20001 /* SlideGenWatch */ = {
+			isa = PBXGroup;
+			children = (
+				B20001 /* SlideGenWatchApp.swift */,
+				B20002 /* WatchRemoteView.swift */,
+				B20003 /* Assets.xcassets */,
+			);
+			path = SlideGenWatch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10001 /* SlideGen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G10003 /* Build configuration list for PBXNativeTarget "SlideGen" */;
+			buildPhases = (
+				F10002 /* Sources */,
+				D10001 /* Frameworks */,
+				F10003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SlideGen;
+			productName = SlideGen;
+			productReference = C10001 /* SlideGen.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F20001 /* SlideGenWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G20003 /* Build configuration list for PBXNativeTarget "SlideGenWatch" */;
+			buildPhases = (
+				F20002 /* Sources */,
+				D20001 /* Frameworks */,
+				F20003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SlideGenWatch;
+			productName = SlideGenWatch;
+			productReference = C20001 /* SlideGenWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		H10001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					F10001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F20001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = G10001 /* Build configuration list for PBXProject "SlideGen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ja,
+			);
+			mainGroup = E10001;
+			productRefGroup = E10005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F10001 /* SlideGen */,
+				F20001 /* SlideGenWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F10003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10012 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20003 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F10002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001 /* SlideGenApp.swift in Sources */,
+				A10002 /* SlideModels.swift in Sources */,
+				A10003 /* LLMService.swift in Sources */,
+				A10004 /* PresentationStore.swift in Sources */,
+				A10005 /* HomeView.swift in Sources */,
+				A10006 /* NewPresentationView.swift in Sources */,
+				A10007 /* SlideEditorView.swift in Sources */,
+				A10008 /* SlidePreviewCard.swift in Sources */,
+				A10009 /* SlideEditSheet.swift in Sources */,
+				A10010 /* TemplateSelectorView.swift in Sources */,
+				A10011 /* ExportView.swift in Sources */,
+				A10013 /* PresentationModeView.swift in Sources */,
+				A10014 /* AIEditView.swift in Sources */,
+				A10015 /* ColorSettingsView.swift in Sources */,
+				A10016 /* SlidePickerView.swift in Sources */,
+				A10017 /* MarkdownParser.swift in Sources */,
+				A10018 /* MarkdownImportView.swift in Sources */,
+				A10019 /* DrawingOverlayView.swift in Sources */,
+				A10020 /* WatchConnectivityService.swift in Sources */,
+				A10022 /* SpeakerCoachService.swift in Sources */,
+				A10023 /* ThemeStore.swift in Sources */,
+				A10024 /* CollaborationService.swift in Sources */,
+				A10025 /* ExternalDisplayManager.swift in Sources */,
+				A10026 /* SpeakerCoachView.swift in Sources */,
+				A10027 /* ThemeBuilderView.swift in Sources */,
+				A10028 /* CollaborationView.swift in Sources */,
+				A10029 /* SlideDrawingView.swift in Sources */,
+				A10030 /* PresenterView.swift in Sources */,
+				A10031 /* VoiceInputView.swift in Sources */,
+				A10040 /* iCloudSyncService.swift in Sources */,
+				A10041 /* WebImportService.swift in Sources */,
+				A10042 /* DesignScoreService.swift in Sources */,
+				A10043 /* RehearsalRecordingService.swift in Sources */,
+				A10044 /* LiveCaptionService.swift in Sources */,
+				A10045 /* QRShareView.swift in Sources */,
+				A10046 /* PPTXExportView.swift in Sources */,
+				A10047 /* CameraImportView.swift in Sources */,
+				A10048 /* BuildAnimationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20001 /* SlideGenWatchApp.swift in Sources */,
+				A20002 /* WatchRemoteView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		G10002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		G10004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		G10005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TEWA5M45RZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SlideGen/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SlideGen;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.slidegen.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		G10006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TEWA5M45RZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SlideGen/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SlideGen;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.slidegen.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		G20001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SlideGen;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.slidegen.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.slidegen.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		G20002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SlideGen;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.slidegen.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.slidegen.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G10001 /* Build configuration list for PBXProject "SlideGen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G10002 /* Debug */,
+				G10004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G10003 /* Build configuration list for PBXNativeTarget "SlideGen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G10005 /* Debug */,
+				G10006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G20003 /* Build configuration list for PBXNativeTarget "SlideGenWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G20001 /* Debug */,
+				G20002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = H10001 /* Project object */;
+}

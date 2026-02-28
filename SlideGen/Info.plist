@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Camera Usage -->
+	<key>NSCameraUsageDescription</key>
+	<string>SlideGen uses the camera to capture images and convert them into presentation slides.</string>
+	
+	<!-- Microphone Usage -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>SlideGen uses the microphone for voice input, speaker coaching, rehearsal recording, and live captions.</string>
+	
+	<!-- Speech Recognition Usage -->
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>SlideGen uses speech recognition to transcribe your voice into text for slide creation and live captions.</string>
+	
+	<!-- Photo Library Usage -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>SlideGen accesses your photo library to import images for your presentations.</string>
+	
+	<!-- Photo Library Add Usage -->
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>SlideGen saves exported presentations and recordings to your photo library.</string>
+	
+	<!-- Local Network Usage (for Multipeer Connectivity) -->
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>SlideGen uses the local network for real-time collaboration with nearby devices.</string>
+	
+	<!-- Bonjour Services (for Multipeer Connectivity) -->
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_slidegen._tcp</string>
+		<string>_slidegen._udp</string>
+	</array>
+	
+	<!-- Face ID Usage (optional, for future secure features) -->
+	<key>NSFaceIDUsageDescription</key>
+	<string>SlideGen may use Face ID to protect your sensitive presentations.</string>
+	
+	<!-- Supported External Accessory Protocols -->
+	<key>UISupportedExternalAccessoryProtocols</key>
+	<array/>
+	
+	<!-- Background Modes -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>external-accessory</string>
+	</array>
+	
+	<!-- App Transport Security -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<false/>
+		<key>NSAllowsArbitraryLoadsForMedia</key>
+		<true/>
+		<key>NSAllowsArbitraryLoadsInWebContent</key>
+		<true/>
+	</dict>
+	
+	<!-- Document Types (for import/export) -->
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>SlideGen Presentation</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.slidegen.presentation</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Markdown</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>net.daringfireball.markdown</string>
+				<string>public.plain-text</string>
+			</array>
+		</dict>
+	</array>
+	
+	<!-- Exported Type Identifiers -->
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>com.slidegen.presentation</string>
+			<key>UTTypeDescription</key>
+			<string>SlideGen Presentation</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+				<string>public.content</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>slidegen</string>
+				</array>
+				<key>public.mime-type</key>
+				<string>application/x-slidegen</string>
+			</dict>
+		</dict>
+	</array>
+	
+	<!-- Imported Type Identifiers -->
+	<key>UTImportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>org.openxmlformats.presentationml.presentation</string>
+			<key>UTTypeDescription</key>
+			<string>PowerPoint Presentation</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+				<string>public.composite-content</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>pptx</string>
+				</array>
+				<key>public.mime-type</key>
+				<string>application/vnd.openxmlformats-officedocument.presentationml.presentation</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
